@@ -34,24 +34,24 @@ D(DOMAIN, REGISTRAR, DnsProvider(PROVIDER),
 
   // Aerial imagery sites
 
-  osm_web_service("hampshire.aerial", "lockheed"),
-  osm_web_service("a.hampshire.aerial", "lockheed"),
-  osm_web_service("b.hampshire.aerial", "lockheed"),
-  osm_web_service("c.hampshire.aerial", "lockheed"),
+  osm_web_service("hampshire.aerial", "lockheed", { h3: true }),
+  osm_web_service("a.hampshire.aerial", "lockheed", { h3: true }),
+  osm_web_service("b.hampshire.aerial", "lockheed", { h3: true }),
+  osm_web_service("c.hampshire.aerial", "lockheed", { h3: true }),
 
-  osm_web_service("surrey.aerial", "lockheed"),
-  osm_web_service("a.surrey.aerial", "lockheed"),
-  osm_web_service("b.surrey.aerial", "lockheed"),
-  osm_web_service("c.surrey.aerial", "lockheed"),
+  osm_web_service("surrey.aerial", "lockheed", { h3: true }),
+  osm_web_service("a.surrey.aerial", "lockheed", { h3: true }),
+  osm_web_service("b.surrey.aerial", "lockheed", { h3: true }),
+  osm_web_service("c.surrey.aerial", "lockheed", { h3: true }),
 
-  osm_web_service("os", "lockheed"),
-  osm_web_service("a.os", "lockheed"),
-  osm_web_service("b.os", "lockheed"),
-  osm_web_service("c.os", "lockheed"),
+  osm_web_service("os", "lockheed", { h3: true }),
+  osm_web_service("a.os", "lockheed", { h3: true }),
+  osm_web_service("b.os", "lockheed", { h3: true }),
+  osm_web_service("c.os", "lockheed", { h3: true }),
 
-  osm_web_service("ea", "lockheed"),
-  osm_web_service("a.ea", "lockheed"),
-  osm_web_service("b.ea", "lockheed"),
-  osm_web_service("c.ea", "lockheed"),
+  osm_web_service("ea", "lockheed", { h3: true }),
+  osm_web_service("a.ea", "lockheed", { h3: true }),
+  osm_web_service("b.ea", "lockheed", { h3: true }),
+  osm_web_service("c.ea", "lockheed", { h3: true }),
 
 );
